@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Crop Production Prediction</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f2; margin:0; color:#203020; }
+    main { max-width:760px; margin:40px auto; padding:28px; background:white; border-radius:14px; box-shadow:0 4px 18px #0001; }
+    h1 { margin-top:0; color:#246b3c; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    label { display:block; font-weight:bold; margin-bottom:6px; }
+    input, select { width:100%; box-sizing:border-box; padding:11px; border:1px solid #ccd5cc; border-radius:7px; }
+    button { margin-top:18px; padding:12px 20px; border:0; border-radius:7px; background:#287a43; color:white; font-weight:bold; cursor:pointer; }
+    .result, .error, .note { margin-top:20px; padding:15px; border-radius:8px; }
+    .result { background:#e8f6eb; } .error { background:#fff0ed; color:#9a2c1c; }
+    .note { background:#fff8df; font-size:14px; }
+    @media(max-width:560px){ .grid{grid-template-columns:1fr;} main{margin:15px;padding:20px;} }
+  </style>
+</head>
+<body>
+<main>
+  <h1>AI Agricultural Crop Production Prediction</h1>
+  <p>Enter crop and weather-related details to estimate production using a machine-learning model.</p>
+  <form method="post">
+    <div class="grid">
+      <div><label for="crop">Crop</label>
+        <select id="crop" name="crop">
+          {% for item in ["Rice","Wheat","Maize","Cotton","Groundnut"] %}
+          <option value="{{ item }}">{{ item }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div><label for="state">State</label>
+        <select id="state" name="state">
+          {% for item in ["Andhra Pradesh","Telangana","Karnataka","Tamil Nadu","Maharashtra"] %}
+          <option value="{{ item }}">{{ item }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div><label for="area_hectares">Cultivated area (hectares)</label><input id="area_hectares" name="area_hectares" type="number" min="0.01" step="0.01" required></div>
+      <div><label for="rainfall_mm">Rainfall (mm)</label><input id="rainfall_mm" name="rainfall_mm" type="number" min="0" step="0.1" required></div>
+      <div><label for="year">Year</label><input id="year" name="year" type="number" min="2000" max="2100" value="2026" required></div>
+    </div>
+    <button type="submit">Predict Production</button>
+  </form>
+
+  {% if prediction is not none %}
+  <section class="result">
+    <h2>Estimated production</h2>
+    <strong>{{ "{:,.2f}".format(prediction) }} tonnes</strong>
+    <p>This is a model estimate, not a guaranteed real-world result.</p>
+  </section>
+  {% endif %}
+  {% if error %}<div class="error">{{ error }}</div>{% endif %}
+  {% if metrics %}
+  <section>
+    <h2>Model evaluation</h2>
+    <p>Mean Absolute Error: {{ metrics.mae }} tonnes</p>
+    <p>R-squared: {{ metrics.r2 }}</p>
+  </section>
+  {% endif %}
+  <div class="note"><strong>Practice-data notice:</strong> This starter project uses a small illustrative synthetic dataset. Its predictions and evaluation scores are for learning only. Replace it with verified agricultural records before making real-world claims.</div>
+</main>
+</body>
+</html>

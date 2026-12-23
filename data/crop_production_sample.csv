@@ -1,0 +1,181 @@
+crop,state,area_hectares,rainfall_mm,year,production_tonnes
+Rice,Andhra Pradesh,3233.19,376.3,2018,9751.14
+Wheat,Tamil Nadu,783.74,457.6,2012,2165.94
+Maize,Telangana,255.74,448.4,2017,935.1
+Cotton,Maharashtra,230.03,558.8,2023,311.17
+Groundnut,Karnataka,2987.4,1199.9,2010,7107.22
+Rice,Andhra Pradesh,882.33,793.7,2018,3028.16
+Wheat,Tamil Nadu,4790.34,703.4,2012,13765.43
+Maize,Telangana,1859.0,711.2,2018,8023.4
+Cotton,Maharashtra,3675.69,913.0,2022,5415.24
+Groundnut,Karnataka,1536.57,1010.1,2021,3307.67
+Rice,Andhra Pradesh,3552.4,398.1,2017,12265.07
+Wheat,Tamil Nadu,4927.59,1248.1,2013,16616.38
+Maize,Telangana,2321.71,1225.8,2015,10581.05
+Cotton,Maharashtra,1126.58,630.3,2012,1720.44
+Groundnut,Karnataka,938.58,1115.6,2015,2031.04
+Rice,Andhra Pradesh,1422.74,1321.7,2017,6323.47
+Wheat,Tamil Nadu,4229.97,1164.8,2017,15654.99
+Maize,Telangana,4044.72,771.2,2012,15446.91
+Cotton,Maharashtra,4720.26,1270.2,2020,7875.31
+Groundnut,Karnataka,2546.23,1278.9,2024,5214.7
+Rice,Andhra Pradesh,784.19,1132.2,2018,3464.03
+Wheat,Tamil Nadu,2199.33,962.7,2021,6618.72
+Maize,Telangana,4987.93,885.0,2012,22568.87
+Cotton,Maharashtra,4319.4,510.5,2015,6583.23
+Groundnut,Karnataka,2168.58,416.7,2022,3810.92
+Rice,Andhra Pradesh,2393.44,614.0,2010,8773.79
+Wheat,Tamil Nadu,661.3,1279.0,2018,2444.04
+Maize,Telangana,1766.86,658.2,2015,6893.69
+Cotton,Maharashtra,4773.7,1269.6,2018,9523.29
+Groundnut,Karnataka,3833.61,883.1,2013,8468.97
+Rice,Andhra Pradesh,1562.38,1020.9,2016,5770.55
+Wheat,Tamil Nadu,3836.3,916.3,2010,12484.59
+Maize,Telangana,2494.17,467.5,2021,10008.73
+Cotton,Maharashtra,4175.16,672.9,2011,5915.86
+Groundnut,Karnataka,2880.05,432.7,2025,5355.64
+Rice,Andhra Pradesh,4892.12,909.3,2014,17323.21
+Wheat,Tamil Nadu,2428.88,927.3,2018,7800.1
+Maize,Telangana,3072.31,1362.6,2016,15190.76
+Cotton,Maharashtra,2055.06,1055.3,2021,3471.72
+Groundnut,Karnataka,2636.12,477.1,2017,4149.55
+Rice,Andhra Pradesh,203.07,931.6,2017,701.17
+Wheat,Tamil Nadu,3568.42,411.8,2012,10405.89
+Maize,Telangana,4312.21,424.4,2017,14772.76
+Cotton,Maharashtra,2478.53,916.2,2025,3815.56
+Groundnut,Karnataka,2417.57,777.4,2013,4276.27
+Rice,Andhra Pradesh,2212.15,794.8,2024,9002.49
+Wheat,Tamil Nadu,365.44,1036.1,2013,1079.64
+Maize,Telangana,3668.25,1190.6,2013,16169.19
+Cotton,Maharashtra,1032.02,821.0,2023,1516.14
+Groundnut,Karnataka,2366.88,1268.2,2012,5229.45
+Rice,Andhra Pradesh,4320.61,927.8,2011,17515.88
+Wheat,Tamil Nadu,2748.88,365.5,2012,7907.78
+Maize,Telangana,4258.61,524.6,2025,15934.12
+Cotton,Maharashtra,4336.79,1297.6,2015,7545.79
+Groundnut,Karnataka,4928.01,628.5,2024,8689.0
+Rice,Andhra Pradesh,3513.3,1117.0,2025,13375.04
+Wheat,Tamil Nadu,1553.87,1367.1,2011,5716.12
+Maize,Telangana,380.11,963.4,2015,1485.36
+Cotton,Maharashtra,2588.36,1243.9,2012,4744.13
+Groundnut,Karnataka,3408.54,597.0,2013,6928.87
+Rice,Andhra Pradesh,2891.41,957.9,2011,11746.34
+Wheat,Tamil Nadu,2154.2,962.9,2020,7676.85
+Maize,Telangana,1100.87,1102.0,2017,4744.65
+Cotton,Maharashtra,741.3,1027.8,2024,1204.73
+Groundnut,Karnataka,3784.14,426.2,2024,6714.08
+Rice,Andhra Pradesh,2858.67,455.0,2016,9482.24
+Wheat,Tamil Nadu,749.04,716.5,2012,2429.09
+Maize,Telangana,1910.68,515.6,2019,7348.93
+Cotton,Maharashtra,4937.44,1036.7,2010,8757.01
+Groundnut,Karnataka,2817.55,1328.3,2013,6976.17
+Rice,Andhra Pradesh,758.03,471.2,2013,2673.39
+Wheat,Tamil Nadu,861.69,645.8,2016,2628.8
+Maize,Telangana,1097.63,1015.9,2018,4886.68
+Cotton,Maharashtra,1330.49,1303.6,2011,2150.94
+Groundnut,Karnataka,2175.52,640.5,2010,3899.45
+Rice,Andhra Pradesh,741.02,1378.8,2015,3336.37
+Wheat,Tamil Nadu,2803.23,799.1,2010,7773.1
+Maize,Telangana,4730.75,1075.6,2014,21664.02
+Cotton,Maharashtra,4189.52,961.6,2014,6857.4
+Groundnut,Karnataka,304.96,732.9,2011,644.46
+Rice,Andhra Pradesh,1129.38,612.0,2013,3826.22
+Wheat,Tamil Nadu,2843.43,1268.4,2014,10881.18
+Maize,Telangana,1260.01,520.6,2015,5161.47
+Cotton,Maharashtra,221.45,1123.4,2020,414.07
+Groundnut,Karnataka,2117.39,1053.4,2017,4282.15
+Rice,Andhra Pradesh,3958.14,463.5,2011,14285.3
+Wheat,Tamil Nadu,1189.93,1207.4,2024,3982.37
+Maize,Telangana,4120.63,1264.9,2017,17167.52
+Cotton,Maharashtra,1046.34,694.7,2012,1771.57
+Groundnut,Karnataka,1467.71,1023.6,2022,3249.28
+Rice,Andhra Pradesh,4233.94,697.7,2010,13910.97
+Wheat,Tamil Nadu,4854.96,537.5,2018,12033.12
+Maize,Telangana,3023.2,713.0,2020,11974.29
+Cotton,Maharashtra,4922.76,471.4,2016,6501.98
+Groundnut,Karnataka,3573.05,351.8,2016,5788.22
+Rice,Andhra Pradesh,442.87,1047.4,2020,1852.43
+Wheat,Tamil Nadu,3350.6,480.9,2019,9159.18
+Maize,Telangana,3367.78,692.5,2019,13624.86
+Cotton,Maharashtra,1040.02,1048.2,2022,1855.25
+Groundnut,Karnataka,4523.75,996.3,2019,9304.3
+Rice,Andhra Pradesh,4185.25,669.1,2016,14745.59
+Wheat,Tamil Nadu,2941.93,1037.4,2024,9584.28
+Maize,Telangana,3410.57,886.7,2015,15101.98
+Cotton,Maharashtra,1490.55,1047.0,2020,2300.64
+Groundnut,Karnataka,4764.8,596.6,2019,8177.75
+Rice,Andhra Pradesh,1075.74,375.6,2017,3856.3
+Wheat,Tamil Nadu,3095.24,1156.9,2024,10390.98
+Maize,Telangana,3185.85,554.2,2022,12089.51
+Cotton,Maharashtra,1295.52,1038.9,2010,2418.55
+Groundnut,Karnataka,4316.16,1279.7,2023,9015.81
+Rice,Andhra Pradesh,4040.14,1080.7,2024,14794.08
+Wheat,Tamil Nadu,1321.07,1240.8,2024,4183.13
+Maize,Telangana,2376.75,907.7,2020,11310.14
+Cotton,Maharashtra,4467.99,993.3,2023,8110.23
+Groundnut,Karnataka,2784.57,1292.1,2025,6162.69
+Rice,Andhra Pradesh,3783.71,1231.9,2018,17130.8
+Wheat,Tamil Nadu,2654.37,1008.1,2018,8564.22
+Maize,Telangana,3596.37,596.2,2020,13276.78
+Cotton,Maharashtra,2746.75,495.3,2017,3780.64
+Groundnut,Karnataka,848.75,574.7,2023,1513.07
+Rice,Andhra Pradesh,2758.79,786.6,2016,11119.45
+Wheat,Tamil Nadu,2008.44,1158.3,2010,7476.37
+Maize,Telangana,3851.41,749.4,2010,17354.32
+Cotton,Maharashtra,1563.2,759.5,2023,2456.33
+Groundnut,Karnataka,3699.71,1189.9,2017,8239.1
+Rice,Andhra Pradesh,1437.38,859.9,2022,5282.03
+Wheat,Tamil Nadu,3427.8,774.5,2015,11243.6
+Maize,Telangana,4605.75,1379.8,2010,23781.36
+Cotton,Maharashtra,3000.27,1046.1,2012,5305.98
+Groundnut,Karnataka,764.93,834.8,2011,1439.3
+Rice,Andhra Pradesh,1704.03,827.4,2020,6852.38
+Wheat,Tamil Nadu,1957.72,1139.6,2023,6278.15
+Maize,Telangana,501.34,370.4,2011,1989.11
+Cotton,Maharashtra,1814.81,1032.7,2011,3278.76
+Groundnut,Karnataka,4753.1,559.3,2010,8867.66
+Rice,Andhra Pradesh,1268.87,847.2,2013,4907.48
+Wheat,Tamil Nadu,1168.03,1084.4,2021,3603.66
+Maize,Telangana,3075.51,1135.3,2013,15134.58
+Cotton,Maharashtra,902.45,676.6,2010,1505.81
+Groundnut,Karnataka,2921.4,1303.4,2022,6381.63
+Rice,Andhra Pradesh,3603.57,429.8,2017,10691.76
+Wheat,Tamil Nadu,3885.16,1242.8,2013,14448.29
+Maize,Telangana,2873.07,393.1,2023,10667.42
+Cotton,Maharashtra,437.89,1029.9,2010,807.48
+Groundnut,Karnataka,4129.42,460.8,2021,7449.7
+Rice,Andhra Pradesh,4160.67,1092.7,2023,15809.9
+Wheat,Tamil Nadu,2656.56,1033.0,2025,8691.25
+Maize,Telangana,4146.1,972.1,2020,19715.03
+Cotton,Maharashtra,4170.58,441.0,2024,5429.78
+Groundnut,Karnataka,2377.07,990.8,2022,4797.06
+Rice,Andhra Pradesh,2522.1,691.3,2025,8479.59
+Wheat,Tamil Nadu,4009.38,707.4,2018,12038.78
+Maize,Telangana,2631.47,550.6,2017,10513.45
+Cotton,Maharashtra,2494.03,1146.1,2025,4551.6
+Groundnut,Karnataka,2505.02,1182.6,2012,5306.52
+Rice,Andhra Pradesh,2081.57,605.5,2021,7244.88
+Wheat,Tamil Nadu,2701.52,796.8,2020,7960.55
+Maize,Telangana,2323.35,672.0,2017,8372.97
+Cotton,Maharashtra,1043.66,475.5,2015,1358.37
+Groundnut,Karnataka,3719.16,640.3,2019,7743.88
+Rice,Andhra Pradesh,4179.88,661.1,2021,13787.24
+Wheat,Tamil Nadu,169.33,910.8,2018,478.7
+Maize,Telangana,367.18,656.7,2014,1495.84
+Cotton,Maharashtra,3788.68,457.7,2010,5383.42
+Groundnut,Karnataka,2400.05,812.5,2015,5287.45
+Rice,Andhra Pradesh,1337.14,1254.8,2013,6130.82
+Wheat,Tamil Nadu,2063.47,427.8,2011,5056.63
+Maize,Telangana,4074.6,1346.6,2012,21438.97
+Cotton,Maharashtra,680.41,1152.7,2017,1281.67
+Groundnut,Karnataka,1963.85,1303.9,2019,4779.28
+Rice,Andhra Pradesh,4951.15,670.6,2011,18219.07
+Wheat,Tamil Nadu,3726.44,1345.0,2016,13327.94
+Maize,Telangana,1396.77,435.2,2017,4677.57
+Cotton,Maharashtra,467.82,352.8,2024,655.45
+Groundnut,Karnataka,2402.57,384.3,2019,4277.65
+Rice,Andhra Pradesh,3544.64,826.7,2017,14774.22
+Wheat,Tamil Nadu,3960.36,1006.3,2016,12724.87
+Maize,Telangana,2768.36,1030.0,2018,13332.69
+Cotton,Maharashtra,449.91,524.2,2019,658.77
+Groundnut,Karnataka,4138.78,1317.3,2024,8435.05
